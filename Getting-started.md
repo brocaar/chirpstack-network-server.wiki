@@ -4,7 +4,7 @@ Before you install the LoRa Server, make sure you've installed the requirements 
 
 #### MQTT server
 
-LoRa Server makes use of MQTT for communication with the gateways and applications. [Mosquitto](http://mosquitto.org/) is a popular open-source MQTT server.
+LoRa Server makes use of MQTT for communication with the gateways and applications. [Mosquitto](http://mosquitto.org/) is a popular open-source MQTT server. Make sure you install a recent version of Mosquitto (the Mosquitto project provides repositories for various Linux distributions).
 
 #### PostgreSQL server
 
@@ -22,7 +22,7 @@ Most LoRa gateways use a [protocol](https://github.com/Lora-net/packet_forwarder
 
 * Download and unpack a pre-compiled binary from the [releases](https://github.com/brocaar/loraserver/releases) page. Alternatively, build the code from source (not covered).
 
-* For a full list of arguments that you can pass to the ``loraserver`` binary, run it with the ``--help`` flag. Note that all arguments can be passed as environment variables as well. When running ``loraserver`` with the ``--db-automigrate`` flag, it will automatically create (or update) the database schema (see the migrations folder in this repository).
+* For a full list of arguments that you can pass to the ``loraserver`` binary, run it with the ``--help`` flag. Note that all arguments can be passed as environment variables as well. When running ``loraserver`` with the ``--db-automigrate`` flag, it will automatically create (or update) the database schema (see the migrations folder in this repository). See [Configuration](https://github.com/brocaar/loraserver/wiki/Configuration) for details on each config option.
 
 * After you've started ``loraserver`` successfully, point your browser to [http://localhost:8000/](http://localhost:8000/).
 
